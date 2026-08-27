@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "WorkHub",
+    "slug": "workhub-commercial",
+    "version": "18.0.0",
+    "orientation": "portrait",
+    "scheme": "workhub",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.workhub.app",
+      "buildNumber": "18",
+      "infoPlist": {
+        "NSCameraUsageDescription": "WorkHub uses the camera for timestamped attendance and site evidence photos.",
+        "NSLocationWhenInUseUsageDescription": "WorkHub uses location to enforce optional site geofences and stamp attendance/site evidence.",
+        "NSPhotoLibraryAddUsageDescription": "WorkHub can save generated site evidence images to your photo library."
+      },
+      "privacyManifests": {
+        "NSPrivacyAccessedAPITypes": []
+      }
+    },
+    "android": {
+      "package": "com.workhub.app",
+      "versionCode": 18,
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-camera",
+      "expo-location",
+      "expo-secure-store",
+      "expo-notifications",
+      "@sentry/react-native/expo"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "supabaseUrl": "${EXPO_PUBLIC_SUPABASE_URL}",
+      "supabasePublishableKey": "${EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY}",
+      "easProjectId": "${EXPO_PUBLIC_EAS_PROJECT_ID}",
+      "releaseChannel": "production"
+    }
+  }
+}
